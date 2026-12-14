@@ -1,0 +1,24 @@
+WEBGIS MANGROVE JAWA TIMUR — PAKET PUBLIKASI GITHUB PAGES
+
+ISI FOLDER
+- index.html       : halaman utama (dashboard)
+- dashboard.html   : salinan halaman dashboard
+- peta/index.html  : peta interaktif hasil ekspor QGIS2Web
+- peta/css, js, data, legend, images, custom_code, webfonts, dll.: aset pendukung peta
+
+CARA MENGUNGGAH KE GITHUB
+1. Ekstrak ZIP ini di komputer.
+2. Buat repository GitHub baru. Untuk GitHub Pages pada GitHub Free, gunakan repository Public.
+3. Pada halaman repository, pilih Add file > Upload files.
+4. Buka folder hasil ekstrak. Pilih SEMUA ISI di dalam folder ini (index.html, dashboard.html, folder peta), lalu seret ke area unggah GitHub. Jangan mengunggah folder ZIP atau membuat folder pembungkus tambahan.
+5. Klik Commit changes.
+6. Buka Settings > Pages. Pada bagian Build and deployment, pilih Deploy from a branch.
+7. Pilih branch main dan folder /(root), lalu Save.
+8. Tunggu sampai tautan situs muncul di halaman Settings > Pages.
+
+CATATAN PENTING
+- index.html di root adalah dashboard, agar situs langsung membuka dashboard.
+- Dashboard memuat peta dari ./peta/index.html. Struktur folder peta harus tetap seperti di paket ini.
+- Jangan menghapus atau memindahkan isi folder peta/css, peta/js, peta/data, peta/legend, atau peta/custom_code.
+- Jalankan situs dari alamat GitHub Pages (HTTPS), bukan dengan membuka file index.html terpisah bila ingin menguji perilaku publikasi.
+- Data polygon menunjukkan area yang berhasil didigitasi/diidentifikasi pada lokasi yang dipetakan, bukan otomatis seluruh tutupan mangrove suatu wilayah.
